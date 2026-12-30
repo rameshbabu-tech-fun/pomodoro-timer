@@ -8,16 +8,18 @@ A small, beginner-friendly command-line Pomodoro timer built with Python's stand
 python3 pomodoro.py
 ```
 
-Custom focus and break lengths (in minutes):
+Custom focus, short break, and long break lengths (in minutes):
 
 ```bash
-python3 pomodoro.py --focus 15 --break 3
+python3 pomodoro.py --focus 15 --break 3 --long-break 10
 ```
 
-Quick test run (6-second focus, 3-second break):
+After every **4 focus sessions**, the timer automatically gives you a longer break (15 minutes by default).
+
+Quick test run (6-second focus, 3-second short break, 6-second long break):
 
 ```bash
-python3 pomodoro.py --focus 0.1 --break 0.05
+python3 pomodoro.py --focus 0.1 --break 0.05 --long-break 0.1
 ```
 
 ## Controls
@@ -37,6 +39,5 @@ python3 -m unittest test_pomodoro.py
 
 ## Ideas to Try Next
 
-- Add a longer 15-minute break after every 4 focus sessions.
 - Save completed sessions to a text or JSON file with today's date.
 - Add a task label so you know what you're focusing on.
